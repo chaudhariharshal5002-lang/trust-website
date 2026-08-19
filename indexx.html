@@ -1,0 +1,5031 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>सेवा परिवर्तन ट्रस्ट | समाजासाठी एक पाऊल</title>
+
+<meta
+    name="description"
+    content="सेवा परिवर्तन ट्रस्ट - शिक्षण, जलसंवर्धन, महिला सक्षमीकरण आणि शाश्वत विकासासाठी कार्यरत सामाजिक संस्था."
+>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+>
+
+<!-- Razorpay Checkout -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+
+<style>
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root{
+
+    --green-950:#06291e;
+    --green-900:#073d2c;
+    --green-800:#0b4d38;
+    --green-700:#126448;
+    --green-600:#176f4e;
+    --green-500:#23966b;
+
+    --gold-600:#b97819;
+    --gold-500:#d79d3d;
+    --gold-400:#edc46d;
+    --gold-300:#f6dda1;
+
+    --cream:#f7f4eb;
+    --cream-2:#fcfaf5;
+
+    --white:#ffffff;
+
+    --text:#17352a;
+    --muted:#68776f;
+
+    --border:#e4ebe6;
+
+    --shadow-sm:
+        0 8px 25px rgba(6,41,30,.06);
+
+    --shadow-md:
+        0 18px 50px rgba(6,41,30,.10);
+
+    --shadow-lg:
+        0 30px 80px rgba(6,41,30,.15);
+
+    --radius-sm:10px;
+    --radius-md:18px;
+    --radius-lg:28px;
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:90px;
+}
+
+body{
+
+    font-family:
+        "Noto Sans Devanagari",
+        "Poppins",
+        sans-serif;
+
+    color:var(--text);
+
+    background:#fff;
+
+    line-height:1.8;
+
+    overflow-x:hidden;
+}
+
+body.no-scroll{
+    overflow:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+button,
+input,
+textarea,
+select{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+::selection{
+    background:var(--gold-400);
+    color:var(--green-950);
+}
+
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+.container{
+    width:min(92%,1200px);
+    margin:auto;
+}
+
+.section{
+    padding:100px 0;
+}
+
+.cream{
+    background:var(--cream);
+}
+
+.section-head{
+
+    max-width:760px;
+
+    margin:
+        0 auto 55px;
+
+    text-align:center;
+
+}
+
+.section-kicker{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:var(--green-600);
+
+    font-size:13px;
+
+    font-weight:800;
+
+    letter-spacing:.5px;
+
+    text-transform:uppercase;
+
+}
+
+.section-kicker::before{
+
+    content:"";
+
+    width:28px;
+    height:2px;
+
+    background:var(--gold-500);
+
+}
+
+.section-head h2{
+
+    margin-top:10px;
+
+    font-size:
+        clamp(30px,4vw,44px);
+
+    line-height:1.3;
+
+    letter-spacing:-.5px;
+
+}
+
+.section-head p{
+
+    margin-top:14px;
+
+    color:var(--muted);
+
+    font-size:15px;
+
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    min-height:50px;
+
+    padding:
+        0 22px;
+
+    border-radius:12px;
+
+    border:1px solid transparent;
+
+    font-size:14px;
+
+    font-weight:800;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.btn-primary{
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green-600),
+            var(--green-800)
+        );
+
+    box-shadow:
+        0 12px 28px rgba(23,111,78,.22);
+
+}
+
+.btn-primary:hover{
+
+    box-shadow:
+        0 18px 35px rgba(23,111,78,.30);
+
+}
+
+.btn-gold{
+
+    color:var(--green-950);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-400),
+            var(--gold-500)
+        );
+
+    box-shadow:
+        0 12px 28px rgba(215,157,61,.22);
+
+}
+
+.btn-outline{
+
+    color:white;
+
+    border-color:
+        rgba(255,255,255,.35);
+
+    background:
+        rgba(255,255,255,.07);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.btn-outline:hover{
+
+    background:white;
+
+    color:var(--green-800);
+
+}
+
+
+/* =========================================================
+   TOPBAR
+========================================================= */
+
+.topbar{
+
+    color:#d9ebe3;
+
+    background:var(--green-950);
+
+    font-size:12px;
+
+}
+
+.topbar-inner{
+
+    min-height:38px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+}
+
+.topbar-right{
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:
+        rgba(255,255,255,.94);
+
+    backdrop-filter:
+        blur(18px);
+
+    border-bottom:
+        1px solid
+        rgba(6,41,30,.06);
+
+}
+
+.nav-inner{
+
+    min-height:82px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+}
+
+.brand{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    flex-shrink:0;
+
+}
+
+.brand-logo{
+
+    width:50px;
+    height:50px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:16px;
+
+    color:var(--green-950);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-400),
+            var(--gold-500)
+        );
+
+    font-size:25px;
+
+    font-weight:900;
+
+    box-shadow:
+        0 8px 20px
+        rgba(215,157,61,.20);
+
+}
+
+.brand-text h1{
+
+    font-size:18px;
+
+    line-height:1.2;
+
+}
+
+.brand-text span{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#78857e;
+
+    font-size:9px;
+
+    font-weight:600;
+
+}
+
+
+.nav-menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:3px;
+
+}
+
+.nav-menu a{
+
+    position:relative;
+
+    padding:
+        10px 11px;
+
+    border-radius:9px;
+
+    color:#34483f;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    transition:.25s;
+
+}
+
+.nav-menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:12px;
+    right:12px;
+
+    bottom:4px;
+
+    height:2px;
+
+    transform:scaleX(0);
+
+    transform-origin:center;
+
+    background:var(--green-600);
+
+    transition:.25s;
+
+}
+
+.nav-menu a:hover{
+
+    color:var(--green-600);
+
+    background:#f0f6f2;
+
+}
+
+.nav-menu a:hover::after{
+
+    transform:scaleX(1);
+
+}
+
+.nav-menu .nav-donate{
+
+    color:white;
+
+    padding:
+        10px 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green-600),
+            var(--green-800)
+        );
+
+}
+
+.nav-menu .nav-donate::after{
+
+    display:none;
+
+}
+
+
+.language{
+
+    margin-left:5px;
+
+    padding:
+        9px 9px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:9px;
+
+    color:var(--green-800);
+
+    background:white;
+
+    outline:none;
+
+    font-size:12px;
+
+    font-weight:700;
+
+}
+
+
+.menu-toggle{
+
+    display:none;
+
+    width:44px;
+    height:44px;
+
+    border:0;
+
+    border-radius:11px;
+
+    color:white;
+
+    background:var(--green-700);
+
+    font-size:21px;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+
+    min-height:
+        min(760px,calc(100vh - 120px));
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    color:white;
+
+    background:
+
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(237,196,109,.22),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 70% 90%,
+            rgba(35,150,107,.25),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            110deg,
+            #03291e 0%,
+            #075039 48%,
+            #176f4e 100%
+        );
+
+}
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:550px;
+    height:550px;
+
+    right:-230px;
+    top:-180px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.13);
+
+    border-radius:50%;
+
+    box-shadow:
+        0 0 0 80px
+        rgba(255,255,255,.025),
+        0 0 0 160px
+        rgba(255,255,255,.02);
+
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120px;
+    bottom:-250px;
+
+    width:450px;
+    height:450px;
+
+    border-radius:50%;
+
+    background:
+        rgba(215,157,61,.08);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:780px;
+
+}
+
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:
+        7px 14px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.18);
+
+    border-radius:30px;
+
+    color:#f7e7bd;
+
+    background:
+        rgba(255,255,255,.06);
+
+    backdrop-filter:blur(10px);
+
+    font-size:12px;
+
+    font-weight:700;
+
+}
+
+.hero h2{
+
+    margin-top:22px;
+
+    font-size:
+        clamp(45px,7vw,78px);
+
+    line-height:1.18;
+
+    letter-spacing:-1.5px;
+
+}
+
+.hero h2 span{
+
+    color:var(--gold-400);
+
+}
+
+.hero-description{
+
+    max-width:700px;
+
+    margin-top:20px;
+
+    color:#d9e9e2;
+
+    font-size:
+        clamp(15px,2vw,18px);
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:13px;
+
+    margin-top:30px;
+
+}
+
+.hero-mini{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+.hero-mini div{
+
+    padding-left:14px;
+
+    border-left:
+        2px solid
+        var(--gold-500);
+
+}
+
+.hero-mini strong{
+
+    display:block;
+
+    font-size:21px;
+
+    color:white;
+
+}
+
+.hero-mini small{
+
+    color:#bcd2c8;
+
+}
+
+
+/* =========================================================
+   TRUST STRIP
+========================================================= */
+
+.trust-strip{
+
+    position:relative;
+
+    z-index:5;
+
+    margin-top:-35px;
+
+}
+
+.trust-box{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    overflow:hidden;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.trust-item{
+
+    padding:22px;
+
+    text-align:center;
+
+    border-right:
+        1px solid
+        var(--border);
+
+}
+
+.trust-item:last-child{
+
+    border-right:0;
+
+}
+
+.trust-item strong{
+
+    display:block;
+
+    color:var(--green-700);
+
+    font-size:25px;
+
+}
+
+.trust-item span{
+
+    color:var(--muted);
+
+    font-size:12px;
+
+}
+
+
+/* =========================================================
+   SERVICE CARDS
+========================================================= */
+
+.services{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+.service-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:30px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:22px;
+
+    background:white;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+
+.service-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:3px;
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--green-600),
+            var(--gold-500)
+        );
+
+    transition:.3s;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.service-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.service-icon{
+
+    width:58px;
+    height:58px;
+
+    display:grid;
+    place-items:center;
+
+    border-radius:16px;
+
+    color:var(--green-700);
+
+    background:#edf6f0;
+
+    font-size:27px;
+
+}
+
+.service-card h3{
+
+    margin-top:18px;
+
+    font-size:20px;
+
+}
+
+.service-card p{
+
+    margin-top:8px;
+
+    color:var(--muted);
+
+    font-size:13px;
+
+}
+
+.service-link{
+
+    display:inline-flex;
+
+    margin-top:18px;
+
+    color:var(--green-600);
+
+    font-size:13px;
+
+    font-weight:800;
+
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+.about-visual{
+
+    min-height:500px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:
+
+        radial-gradient(
+            circle at 25% 25%,
+            rgba(237,196,109,.35),
+            transparent 22%
+        ),
+
+        linear-gradient(
+            145deg,
+            #176f4e,
+            #063c2b
+        );
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.about-visual::before{
+
+    content:"🌱";
+
+    position:absolute;
+
+    top:25%;
+
+    left:50%;
+
+    transform:
+        translate(-50%,-50%);
+
+    font-size:130px;
+
+}
+
+.about-visual::after{
+
+    content:"समुदाय • सेवा • परिवर्तन";
+
+    position:absolute;
+
+    left:30px;
+    right:30px;
+    bottom:35px;
+
+    padding:20px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    border-radius:18px;
+
+    color:white;
+
+    background:
+        rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    text-align:center;
+
+    font-size:20px;
+
+    font-weight:800;
+
+}
+
+.about-content .section-kicker{
+
+    display:inline-flex;
+
+}
+
+.about-content h2{
+
+    margin-top:12px;
+
+    font-size:
+        clamp(32px,4vw,48px);
+
+    line-height:1.25;
+
+}
+
+.about-content p{
+
+    margin-top:16px;
+
+    color:var(--muted);
+
+    font-size:15px;
+
+}
+
+.about-list{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:10px;
+
+    margin:25px 0;
+
+}
+
+.about-list div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:var(--green-800);
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+
+/* =========================================================
+   IMPACT
+========================================================= */
+
+.impact{
+
+    position:relative;
+
+    overflow:hidden;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #04291e,
+            #0a543c
+        );
+
+}
+
+.impact::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    right:-200px;
+    top:-250px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(255,255,255,.08);
+
+    box-shadow:
+        0 0 0 80px
+        rgba(255,255,255,.02);
+
+}
+
+.impact .section-kicker{
+
+    color:var(--gold-400);
+
+}
+
+.impact .section-head h2{
+
+    color:white;
+
+}
+
+.impact .section-head p{
+
+    color:#bfd3ca;
+
+}
+
+.impact-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:18px;
+
+}
+
+.impact-card{
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    border:
+        1px solid
+        rgba(255,255,255,.10);
+
+    border-radius:20px;
+
+    background:
+        rgba(255,255,255,.055);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.impact-card strong{
+
+    display:block;
+
+    color:var(--gold-400);
+
+    font-size:42px;
+
+}
+
+.impact-card span{
+
+    color:#d4e2dc;
+
+    font-size:13px;
+
+}
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:18px;
+
+}
+
+.gallery-card{
+
+    position:relative;
+
+    height:280px;
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+    background:#dfece5;
+
+    cursor:pointer;
+
+}
+
+.gallery-art{
+
+    width:100%;
+    height:100%;
+
+    display:grid;
+
+    place-items:center;
+
+    font-size:90px;
+
+    transition:
+        transform .5s ease;
+
+}
+
+.gallery-card:hover .gallery-art{
+
+    transform:scale(1.1);
+
+}
+
+.gallery-overlay{
+
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    padding:50px 20px 20px;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(0,0,0,.75)
+        );
+
+}
+
+.gallery-overlay h3{
+
+    font-size:17px;
+
+}
+
+.gallery-overlay p{
+
+    color:#e4e9e6;
+
+    font-size:11px;
+
+}
+
+
+/* =========================================================
+   BLOGS
+========================================================= */
+
+.blog-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:22px;
+
+}
+
+.blog-card{
+
+    overflow:hidden;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:22px;
+
+    background:white;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.3s;
+
+}
+
+.blog-card:hover{
+
+    transform:translateY(-7px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.blog-cover{
+
+    height:190px;
+
+    display:grid;
+
+    place-items:center;
+
+    font-size:75px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e6f1eb,
+            #f3dfb2
+        );
+
+}
+
+.blog-content{
+
+    padding:25px;
+
+}
+
+.blog-date{
+
+    color:var(--green-600);
+
+    font-size:11px;
+
+    font-weight:800;
+
+}
+
+.blog-content h3{
+
+    margin-top:8px;
+
+    font-size:19px;
+
+    line-height:1.5;
+
+}
+
+.blog-content p{
+
+    margin-top:8px;
+
+    color:var(--muted);
+
+    font-size:13px;
+
+}
+
+.read-more{
+
+    display:inline-flex;
+
+    margin-top:15px;
+
+    color:var(--green-600);
+
+    font-size:12px;
+
+    font-weight:800;
+
+}
+
+
+/* =========================================================
+   RATINGS
+========================================================= */
+
+.rating-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+.rating-card{
+
+    padding:30px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:22px;
+
+    background:white;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.stars{
+
+    color:var(--gold-500);
+
+    font-size:18px;
+
+    letter-spacing:3px;
+
+}
+
+.rating-card p{
+
+    margin:15px 0;
+
+    color:var(--muted);
+
+    font-size:14px;
+
+}
+
+.rating-person{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.avatar{
+
+    width:40px;
+    height:40px;
+
+    display:grid;
+    place-items:center;
+
+    border-radius:50%;
+
+    color:white;
+
+    background:var(--green-700);
+
+    font-weight:800;
+
+}
+
+
+/* =========================================================
+   SOCIAL
+========================================================= */
+
+.social-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.social-card{
+
+    width:150px;
+
+    padding:25px 15px;
+
+    text-align:center;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:18px;
+
+    background:white;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.3s;
+
+}
+
+.social-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.social-icon{
+
+    width:50px;
+    height:50px;
+
+    display:grid;
+    place-items:center;
+
+    margin:auto;
+
+    border-radius:15px;
+
+    color:var(--green-700);
+
+    background:#edf6f0;
+
+    font-size:22px;
+
+    font-weight:900;
+
+}
+
+.social-card strong{
+
+    display:block;
+
+    margin-top:10px;
+
+    font-size:14px;
+
+}
+
+.social-card span{
+
+    color:var(--muted);
+
+    font-size:11px;
+
+}
+
+
+/* =========================================================
+   DONATION
+========================================================= */
+
+.donation{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:100px 0;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #06291e,
+            #0b6044
+        );
+
+}
+
+.donation::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    left:-250px;
+    bottom:-300px;
+
+    border-radius:50%;
+
+    background:
+        rgba(215,157,61,.08);
+
+}
+
+.donation-inner{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:
+        .9fr 1.1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.donation-text .section-kicker{
+
+    color:var(--gold-400);
+
+}
+
+.donation-text h2{
+
+    margin-top:12px;
+
+    color:white;
+
+    font-size:
+        clamp(32px,4vw,50px);
+
+    line-height:1.3;
+
+}
+
+.donation-text p{
+
+    margin-top:16px;
+
+    color:#c9ddd4;
+
+}
+
+.donation-features{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:10px;
+
+    margin-top:25px;
+
+}
+
+.donation-features div{
+
+    color:#dbeae4;
+
+    font-size:13px;
+
+}
+
+
+/* PAYMENT BOX */
+
+.payment-box{
+
+    padding:35px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+
+    border-radius:25px;
+
+    background:
+        rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+        0 25px 60px
+        rgba(0,0,0,.20);
+
+}
+
+.payment-box h3{
+
+    margin-bottom:20px;
+
+    color:white;
+
+    font-size:22px;
+
+}
+
+.amount-buttons{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(5,1fr);
+
+    gap:8px;
+
+}
+
+.amount-buttons button{
+
+    min-height:44px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    border-radius:9px;
+
+    color:white;
+
+    background:
+        rgba(255,255,255,.08);
+
+    font-size:12px;
+
+    font-weight:800;
+
+    transition:.25s;
+
+}
+
+.amount-buttons button:hover,
+.amount-buttons button.selected{
+
+    color:var(--green-950);
+
+    background:var(--gold-400);
+
+}
+
+.custom-label{
+
+    display:block;
+
+    margin:
+        20px 0 7px;
+
+    color:#dbeae4;
+
+    font-size:12px;
+
+}
+
+.amount-input{
+
+    display:flex;
+
+    align-items:center;
+
+    border:
+        1px solid
+        rgba(255,255,255,.16);
+
+    border-radius:10px;
+
+    background:
+        rgba(255,255,255,.06);
+
+    overflow:hidden;
+
+}
+
+.amount-input span{
+
+    padding-left:14px;
+
+    color:var(--gold-400);
+
+    font-weight:900;
+
+}
+
+.amount-input input{
+
+    width:100%;
+
+    padding:13px;
+
+    border:0;
+
+    outline:0;
+
+    color:white;
+
+    background:transparent;
+
+}
+
+.amount-input input::placeholder{
+
+    color:#a9c1b7;
+
+}
+
+.donor-fields{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:10px;
+
+    margin-top:12px;
+
+}
+
+.donor-fields input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.16);
+
+    border-radius:10px;
+
+    outline:0;
+
+    color:white;
+
+    background:
+        rgba(255,255,255,.06);
+
+}
+
+.donor-fields input::placeholder{
+
+    color:#a9c1b7;
+
+}
+
+.donor-fields input:focus{
+
+    border-color:var(--gold-400);
+
+}
+
+.payment-button{
+
+    width:100%;
+
+    margin-top:15px;
+
+    min-height:53px;
+
+    border:0;
+
+    border-radius:12px;
+
+    color:var(--green-950);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-400),
+            var(--gold-500)
+        );
+
+    font-size:15px;
+
+    font-weight:900;
+
+    box-shadow:
+        0 12px 30px
+        rgba(215,157,61,.22);
+
+    transition:.25s;
+
+}
+
+.payment-button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 18px 35px
+        rgba(215,157,61,.30);
+
+}
+
+.payment-note{
+
+    margin-top:12px;
+
+    text-align:center;
+
+    color:#9fbab0;
+
+    font-size:10px;
+
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        .8fr 1.2fr;
+
+    gap:25px;
+
+}
+
+.contact-info{
+
+    padding:35px;
+
+    border-radius:24px;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            145deg,
+            var(--green-800),
+            var(--green-950)
+        );
+
+}
+
+.contact-info h2{
+
+    color:white;
+
+    font-size:30px;
+
+}
+
+.contact-info > p{
+
+    margin-top:10px;
+
+    color:#c5dbd1;
+
+    font-size:13px;
+
+}
+
+.contact-item{
+
+    padding:18px 0;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.10);
+
+}
+
+.contact-item strong{
+
+    display:block;
+
+    color:var(--gold-400);
+
+    font-size:12px;
+
+}
+
+.contact-item span{
+
+    color:#dce9e4;
+
+    font-size:13px;
+
+}
+
+.contact-form{
+
+    padding:35px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:24px;
+
+    background:white;
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.form-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+}
+
+.form-group{
+
+    margin-bottom:16px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    font-size:12px;
+
+    font-weight:800;
+
+}
+
+.form-control{
+
+    width:100%;
+
+    padding:13px 14px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:10px;
+
+    outline:0;
+
+    color:var(--text);
+
+    background:#fbfdfc;
+
+    font-size:13px;
+
+}
+
+.form-control:focus{
+
+    border-color:var(--green-500);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(35,150,107,.08);
+
+}
+
+textarea.form-control{
+
+    min-height:130px;
+
+    resize:vertical;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer{
+
+    padding-top:65px;
+
+    color:#b9cec5;
+
+    background:var(--green-950);
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr 1.3fr;
+
+    gap:40px;
+
+}
+
+.footer-logo{
+
+    width:48px;
+    height:48px;
+
+    display:grid;
+    place-items:center;
+
+    margin-bottom:12px;
+
+    border-radius:14px;
+
+    color:var(--green-950);
+
+    background:var(--gold-500);
+
+    font-size:23px;
+
+    font-weight:900;
+
+}
+
+.footer h3{
+
+    margin-bottom:13px;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+.footer p,
+.footer a{
+
+    font-size:12px;
+
+}
+
+.footer a{
+
+    display:block;
+
+    margin:7px 0;
+
+    color:#b9cec5;
+
+    transition:.2s;
+
+}
+
+.footer a:hover{
+
+    color:var(--gold-400);
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+.footer-social a{
+
+    width:36px;
+    height:36px;
+
+    display:grid;
+    place-items:center;
+
+    margin:0;
+
+    border-radius:9px;
+
+    background:
+        rgba(255,255,255,.08);
+
+}
+
+.copyright{
+
+    margin-top:55px;
+
+    padding:18px;
+
+    text-align:center;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.08);
+
+    color:#8fa99f;
+
+    font-size:10px;
+
+}
+
+
+/* =========================================================
+   TOAST
+========================================================= */
+
+.toast{
+
+    position:fixed;
+
+    z-index:9999;
+
+    right:25px;
+    bottom:25px;
+
+    max-width:350px;
+
+    padding:15px 18px;
+
+    border-radius:13px;
+
+    color:white;
+
+    background:var(--green-950);
+
+    box-shadow:var(--shadow-lg);
+
+    transform:
+        translateY(120px);
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.4s;
+
+    font-size:13px;
+
+}
+
+.toast.show{
+
+    transform:
+        translateY(0);
+
+    opacity:1;
+
+}
+
+
+/* =========================================================
+   SCROLL TOP
+========================================================= */
+
+.scroll-top{
+
+    position:fixed;
+
+    z-index:999;
+
+    right:22px;
+    bottom:22px;
+
+    width:44px;
+    height:44px;
+
+    border:0;
+
+    border-radius:50%;
+
+    color:white;
+
+    background:var(--green-700);
+
+    box-shadow:var(--shadow-md);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+    transition:.3s;
+
+}
+
+.scroll-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+
+/* =========================================================
+   ANIMATION
+========================================================= */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(25px);
+
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+
+}
+
+.reveal.visible{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1100px){
+
+    .nav-menu a{
+
+        padding:
+            9px 7px;
+
+        font-size:11px;
+
+    }
+
+    .services{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+    .impact-grid{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+
+@media(max-width:800px){
+
+    .topbar{
+
+        display:none;
+
+    }
+
+    .nav-inner{
+
+        min-height:70px;
+
+    }
+
+    .menu-toggle{
+
+        display:block;
+
+    }
+
+    .nav-menu{
+
+        position:absolute;
+
+        top:70px;
+
+        left:0;
+        right:0;
+
+        display:none;
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+        gap:2px;
+
+        padding:12px;
+
+        border-top:
+            1px solid
+            var(--border);
+
+        background:white;
+
+        box-shadow:
+            0 20px 30px
+            rgba(0,0,0,.10);
+
+    }
+
+    .nav-menu.active{
+
+        display:flex;
+
+    }
+
+    .nav-menu a{
+
+        padding:12px;
+
+        text-align:center;
+
+        font-size:13px;
+
+    }
+
+    .nav-menu .nav-donate{
+
+        margin-top:4px;
+
+    }
+
+    .language{
+
+        margin:
+            7px auto;
+
+    }
+
+    .hero{
+
+        min-height:650px;
+
+    }
+
+    .hero h2{
+
+        font-size:45px;
+
+    }
+
+    .trust-box{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+    .trust-item:nth-child(2){
+
+        border-right:0;
+
+    }
+
+    .trust-item:nth-child(-n+2){
+
+        border-bottom:
+            1px solid
+            var(--border);
+
+    }
+
+    .about-grid,
+    .donation-inner,
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .about-visual{
+
+        min-height:400px;
+
+    }
+
+    .gallery{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+    .blog-grid,
+    .rating-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+@media(max-width:550px){
+
+    .section{
+
+        padding:70px 0;
+
+    }
+
+    .hero{
+
+        min-height:620px;
+
+    }
+
+    .hero h2{
+
+        font-size:40px;
+
+    }
+
+    .hero-description{
+
+        font-size:14px;
+
+    }
+
+    .hero-mini{
+
+        gap:15px;
+
+    }
+
+    .hero-mini strong{
+
+        font-size:17px;
+
+    }
+
+    .trust-box{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .trust-item{
+
+        border-right:0;
+
+        border-bottom:
+            1px solid
+            var(--border);
+
+    }
+
+    .trust-item:last-child{
+
+        border-bottom:0;
+
+    }
+
+    .services,
+    .impact-grid,
+    .gallery{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .gallery-card{
+
+        height:260px;
+
+    }
+
+    .about-list{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .donation-features{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .payment-box{
+
+        padding:22px;
+
+    }
+
+    .amount-buttons{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+    .donor-fields,
+    .form-row{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .toast{
+
+        left:15px;
+        right:15px;
+        bottom:15px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     TOPBAR
+========================================================= -->
+
+<div class="topbar">
+
+    <div class="container topbar-inner">
+
+        <span>
+            🌱 समाजासाठी संवेदनशील, शाश्वत आणि समताधिष्ठित कार्य
+        </span>
+
+        <div class="topbar-right">
+
+            <span>
+                📞 +91 98765 43210
+            </span>
+
+            <span>
+                ✉ info@sevatrust.org
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<header class="navbar">
+
+    <div class="container nav-inner">
+
+
+        <a href="#home" class="brand">
+
+            <div class="brand-logo">
+                स
+            </div>
+
+            <div class="brand-text">
+
+                <h1>
+                    सेवा परिवर्तन ट्रस्ट
+                </h1>
+
+                <span>
+                    समाजासाठी एक पाऊल
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Menu"
+        >
+            ☰
+        </button>
+
+
+        <nav class="nav-menu" id="navMenu">
+
+            <a href="#home">
+                मुख्यपृष्ठ
+            </a>
+
+            <a href="#about">
+                आमच्याबद्दल
+            </a>
+
+            <a href="#info">
+                माहिती
+            </a>
+
+            <a href="#gallery">
+                गॅलरी
+            </a>
+
+            <a href="#blogs">
+                ब्लॉग
+            </a>
+
+            <a href="#ratings">
+                अभिप्राय
+            </a>
+
+            <a href="#social">
+                सोशल मीडिया
+            </a>
+
+            <a href="#contact">
+                संपर्क
+            </a>
+
+            <a
+                href="#donate"
+                class="nav-donate"
+            >
+                ❤️ देणगी
+            </a>
+
+
+            <select
+                class="language"
+                id="languageSelect"
+            >
+
+                <option value="mr">
+                    मराठी
+                </option>
+
+                <option value="hi">
+                    हिंदी
+                </option>
+
+                <option value="en">
+                    English
+                </option>
+
+            </select>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section id="home" class="hero">
+
+    <div class="container hero-content reveal">
+
+
+        <div class="hero-badge">
+
+            🌱
+            समाज परिवर्तनाची सुरुवात
+
+        </div>
+
+
+        <h2 id="heroTitle">
+
+            एकत्र येऊया,
+            <br>
+
+            <span>
+                समाज घडवूया.
+            </span>
+
+        </h2>
+
+
+        <p
+            class="hero-description"
+            id="heroDescription"
+        >
+
+            शिक्षण, जलसंवर्धन, महिला सक्षमीकरण
+            आणि शाश्वत उपजीविकेच्या माध्यमातून
+            समाजामध्ये सकारात्मक बदल घडविण्यासाठी
+            आम्ही कार्यरत आहोत.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="#donate"
+                class="btn btn-gold"
+            >
+                ❤️ देणगी द्या
+            </a>
+
+            <a
+                href="#about"
+                class="btn btn-outline"
+            >
+                आमच्याबद्दल जाणून घ्या
+            </a>
+
+        </div>
+
+
+        <div class="hero-mini">
+
+            <div>
+
+                <strong>
+                    2500+
+                </strong>
+
+                <small>
+                    लाभार्थी
+                </small>
+
+            </div>
+
+
+            <div>
+
+                <strong>
+                    18+
+                </strong>
+
+                <small>
+                    सामाजिक उपक्रम
+                </small>
+
+            </div>
+
+
+            <div>
+
+                <strong>
+                    38+
+                </strong>
+
+                <small>
+                    स्वयंसेवक
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TRUST STRIP
+========================================================= -->
+
+<div class="trust-strip">
+
+    <div class="container">
+
+        <div class="trust-box reveal">
+
+            <div class="trust-item">
+
+                <strong>
+                    12+
+                </strong>
+
+                <span>
+                    गावे
+                </span>
+
+            </div>
+
+            <div class="trust-item">
+
+                <strong>
+                    2500+
+                </strong>
+
+                <span>
+                    लाभार्थी
+                </span>
+
+            </div>
+
+            <div class="trust-item">
+
+                <strong>
+                    38+
+                </strong>
+
+                <span>
+                    स्वयंसेवक
+                </span>
+
+            </div>
+
+            <div class="trust-item">
+
+                <strong>
+                    18+
+                </strong>
+
+                <span>
+                    सामाजिक उपक्रम
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     INFO
+========================================================= -->
+
+<section id="info" class="section">
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                आमचे कार्य
+            </span>
+
+            <h2>
+                समाजासाठी आमचा छोटासा प्रयत्न
+            </h2>
+
+            <p>
+                समुदायाच्या सहभागातून शाश्वत आणि
+                सकारात्मक बदल घडविणे हे आमचे ध्येय आहे.
+            </p>
+
+        </div>
+
+
+        <div class="services">
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">
+                    💧
+                </div>
+
+                <h3>
+                    जलसंवर्धन
+                </h3>
+
+                <p>
+                    पाणी बचत, जलसाठे आणि पाणलोट
+                    विकासासाठी विविध उपक्रम राबविणे.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="service-link"
+                >
+                    अधिक जाणून घ्या →
+                </a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">
+                    📚
+                </div>
+
+                <h3>
+                    शिक्षण
+                </h3>
+
+                <p>
+                    विद्यार्थ्यांना शिक्षणाच्या समान
+                    संधी उपलब्ध करून देण्यासाठी प्रयत्न.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="service-link"
+                >
+                    अधिक जाणून घ्या →
+                </a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">
+                    👩‍🌾
+                </div>
+
+                <h3>
+                    महिला सक्षमीकरण
+                </h3>
+
+                <p>
+                    कौशल्य प्रशिक्षण, रोजगार आणि
+                    स्वयंरोजगाराच्या संधी निर्माण करणे.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="service-link"
+                >
+                    अधिक जाणून घ्या →
+                </a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">
+                    🌱
+                </div>
+
+                <h3>
+                    शाश्वत उपजीविका
+                </h3>
+
+                <p>
+                    ग्रामीण कुटुंबांसाठी उत्पन्नाचे
+                    शाश्वत साधन निर्माण करण्यासाठी प्रयत्न.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="service-link"
+                >
+                    अधिक जाणून घ्या →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section id="about" class="section cream">
+
+    <div class="container about-grid">
+
+
+        <div class="about-visual reveal">
+        </div>
+
+
+        <div class="about-content reveal">
+
+            <span class="section-kicker">
+                आमची ओळख
+            </span>
+
+            <h2>
+                मदत नव्हे,
+                <br>
+                सक्षमतेकडे एक पाऊल.
+            </h2>
+
+            <p>
+                सेवा परिवर्तन ट्रस्ट ही समाजातील
+                गरजू, वंचित आणि ग्रामीण समुदायांसोबत
+                काम करणारी सामाजिक संस्था आहे.
+            </p>
+
+            <p>
+                शिक्षण, पर्यावरण, जलसंवर्धन,
+                महिला सक्षमीकरण आणि रोजगार निर्मितीच्या
+                माध्यमातून समुदायाला स्वावलंबी बनविणे
+                हा आमचा प्रयत्न आहे.
+            </p>
+
+
+            <div class="about-list">
+
+                <div>
+                    ✓ शिक्षण
+                </div>
+
+                <div>
+                    ✓ जलसंवर्धन
+                </div>
+
+                <div>
+                    ✓ महिला सक्षमीकरण
+                </div>
+
+                <div>
+                    ✓ पर्यावरण
+                </div>
+
+            </div>
+
+
+            <a
+                href="#contact"
+                class="btn btn-primary"
+            >
+                आमच्याशी संपर्क करा →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     IMPACT
+========================================================= -->
+
+<section class="section impact">
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                आमचा प्रभाव
+            </span>
+
+            <h2>
+                छोट्या प्रयत्नातून मोठा बदल
+            </h2>
+
+            <p>
+                समुदायाच्या सहभागातून निर्माण झालेल्या
+                सकारात्मक बदलाची काही उदाहरणे.
+            </p>
+
+        </div>
+
+
+        <div class="impact-grid">
+
+
+            <div class="impact-card reveal">
+
+                <strong>
+                    12+
+                </strong>
+
+                <span>
+                    गावे
+                </span>
+
+            </div>
+
+
+            <div class="impact-card reveal">
+
+                <strong>
+                    2500+
+                </strong>
+
+                <span>
+                    लाभार्थी
+                </span>
+
+            </div>
+
+
+            <div class="impact-card reveal">
+
+                <strong>
+                    38+
+                </strong>
+
+                <span>
+                    स्वयंसेवक
+                </span>
+
+            </div>
+
+
+            <div class="impact-card reveal">
+
+                <strong>
+                    18+
+                </strong>
+
+                <span>
+                    सामाजिक उपक्रम
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     GALLERY
+========================================================= -->
+
+<section id="gallery" class="section">
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                गॅलरी
+            </span>
+
+            <h2>
+                आमच्या कार्याची काही क्षणचित्रे
+            </h2>
+
+            <p>
+                समाजासोबत काम करताना अनुभवलेले
+                काही सुंदर क्षण.
+            </p>
+
+        </div>
+
+
+        <div class="gallery">
+
+
+            <div class="gallery-card reveal">
+
+                <div
+                    class="gallery-art"
+                    style="
+                        background:
+                        linear-gradient(
+                            135deg,
+                            #c8e5d5,
+                            #e9f1dc
+                        );
+                    "
+                >
+                    📚
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3>
+                        शिक्षण उपक्रम
+                    </h3>
+
+                    <p>
+                        विद्यार्थ्यांसोबत शैक्षणिक उपक्रम
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card reveal">
+
+                <div
+                    class="gallery-art"
+                    style="
+                        background:
+                        linear-gradient(
+                            135deg,
+                            #b9dce6,
+                            #e6f5f8
+                        );
+                    "
+                >
+                    💧
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3>
+                        जलसंवर्धन
+                    </h3>
+
+                    <p>
+                        पाणी बचत आणि जलसाठा
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card reveal">
+
+                <div
+                    class="gallery-art"
+                    style="
+                        background:
+                        linear-gradient(
+                            135deg,
+                            #c7dfbd,
+                            #edf5df
+                        );
+                    "
+                >
+                    🌱
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3>
+                        पर्यावरण संवर्धन
+                    </h3>
+
+                    <p>
+                        वृक्षारोपण आणि हरित उपक्रम
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card reveal">
+
+                <div
+                    class="gallery-art"
+                    style="
+                        background:
+                        linear-gradient(
+                            135deg,
+                            #f0d5ad,
+                            #fbefdc
+                        );
+                    "
+                >
+                    👩‍🌾
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3>
+                        महिला सक्षमीकरण
+                    </h3>
+
+                    <p>
+                        कौशल्य आणि स्वयंरोजगार प्रशिक्षण
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card reveal">
+
+                <div
+                    class="gallery-art"
+                    style="
+                        background:
+                        linear-gradient(
+                            135deg,
+                            #d7d2ee,
+                            #f0effa
+                        );
+                    "
+                >
+                    🤝
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3>
+                        समुदाय सहभाग
+                    </h3>
+
+                    <p>
+                        एकत्रित प्रयत्नातून परिवर्तन
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card reveal">
+
+                <div
+                    class="gallery-art"
+                    style="
+                        background:
+                        linear-gradient(
+                            135deg,
+                            #c7e4c2,
+                            #edf7e8
+                        );
+                    "
+                >
+                    🌳
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3>
+                        वृक्षारोपण
+                    </h3>
+
+                    <p>
+                        हरित भविष्यासाठी एक पाऊल
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BLOGS
+========================================================= -->
+
+<section id="blogs" class="section cream">
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                ब्लॉग
+            </span>
+
+            <h2>
+                बदलाच्या काही कथा
+            </h2>
+
+            <p>
+                आमच्या उपक्रमांमधील अनुभव,
+                विचार आणि यशोगाथा.
+            </p>
+
+        </div>
+
+
+        <div class="blog-grid">
+
+
+            <article class="blog-card reveal">
+
+                <div class="blog-cover">
+                    💧
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-date">
+                        १५ ऑगस्ट २०२६
+                    </span>
+
+                    <h3>
+                        एका गावाने पाण्याचा प्रश्न कसा सोडवला?
+                    </h3>
+
+                    <p>
+                        स्थानिक नियोजन आणि समुदायाच्या
+                        सहभागातून निर्माण झालेला सकारात्मक बदल.
+                    </p>
+
+                    <a
+                        href="#"
+                        class="read-more"
+                    >
+                        पुढे वाचा →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="blog-card reveal">
+
+                <div class="blog-cover">
+                    📚
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-date">
+                        ०२ ऑगस्ट २०२६
+                    </span>
+
+                    <h3>
+                        शिक्षणासाठी पालकांचा सहभाग
+                    </h3>
+
+                    <p>
+                        विद्यार्थ्यांच्या शिक्षणात पालक आणि
+                        समुदायाचा सहभाग किती महत्त्वाचा आहे?
+                    </p>
+
+                    <a
+                        href="#"
+                        class="read-more"
+                    >
+                        पुढे वाचा →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="blog-card reveal">
+
+                <div class="blog-cover">
+                    🌱
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-date">
+                        २५ जुलै २०२६
+                    </span>
+
+                    <h3>
+                        गावातील हरित उपक्रम
+                    </h3>
+
+                    <p>
+                        वृक्षारोपण आणि पर्यावरण संवर्धनातून
+                        गावाचा बदलता चेहरा.
+                    </p>
+
+                    <a
+                        href="#"
+                        class="read-more"
+                    >
+                        पुढे वाचा →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     RATINGS
+========================================================= -->
+
+<section
+    id="ratings"
+    class="section"
+>
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                अभिप्राय
+            </span>
+
+            <h2>
+                आमच्याबद्दल लोक काय म्हणतात?
+            </h2>
+
+        </div>
+
+
+        <div class="rating-grid">
+
+
+            <div class="rating-card reveal">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “ट्रस्टच्या कामातील पारदर्शकता आणि
+                    समुदायाशी असलेला संवाद खूप चांगला आहे.”
+                </p>
+
+                <div class="rating-person">
+
+                    <div class="avatar">
+                        स
+                    </div>
+
+                    <strong>
+                        समर्थक, नाशिक
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="rating-card reveal">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “शिक्षण आणि जलसंवर्धनासाठी केलेले
+                    उपक्रम खरोखरच प्रेरणादायी आहेत.”
+                </p>
+
+                <div class="rating-person">
+
+                    <div class="avatar">
+                        अ
+                    </div>
+
+                    <strong>
+                        स्वयंसेवक
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="rating-card reveal">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “समाजातील लोकांना सोबत घेऊन काम
+                    करण्याची पद्धत खूप प्रभावी आहे.”
+                </p>
+
+                <div class="rating-person">
+
+                    <div class="avatar">
+                        र
+                    </div>
+
+                    <strong>
+                        समुदाय सदस्य
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SOCIAL MEDIA
+========================================================= -->
+
+<section id="social" class="section cream">
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                सोशल मीडिया
+            </span>
+
+            <h2>
+                आमच्याशी जोडलेले रहा
+            </h2>
+
+            <p>
+                आमच्या उपक्रमांचे नवीन अपडेट्स
+                सोशल मीडियावर पाहा.
+            </p>
+
+        </div>
+
+
+        <div class="social-wrapper">
+
+
+            <a href="#" class="social-card reveal">
+
+                <div class="social-icon">
+                    f
+                </div>
+
+                <strong>
+                    Facebook
+                </strong>
+
+                <span>
+                    Follow करा
+                </span>
+
+            </a>
+
+
+            <a href="#" class="social-card reveal">
+
+                <div class="social-icon">
+                    ◎
+                </div>
+
+                <strong>
+                    Instagram
+                </strong>
+
+                <span>
+                    Follow करा
+                </span>
+
+            </a>
+
+
+            <a href="#" class="social-card reveal">
+
+                <div class="social-icon">
+                    ▶
+                </div>
+
+                <strong>
+                    YouTube
+                </strong>
+
+                <span>
+                    Subscribe करा
+                </span>
+
+            </a>
+
+
+            <a href="#" class="social-card reveal">
+
+                <div class="social-icon">
+                    in
+                </div>
+
+                <strong>
+                    LinkedIn
+                </strong>
+
+                <span>
+                    Connect करा
+                </span>
+
+            </a>
+
+
+            <a href="#" class="social-card reveal">
+
+                <div class="social-icon">
+                    ☎
+                </div>
+
+                <strong>
+                    WhatsApp
+                </strong>
+
+                <span>
+                    Chat करा
+                </span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     DONATION
+========================================================= -->
+
+<section id="donate" class="donation">
+
+    <div class="container donation-inner">
+
+
+        <div class="donation-text reveal">
+
+            <span class="section-kicker">
+                तुमचे योगदान महत्त्वाचे आहे
+            </span>
+
+            <h2>
+                तुमची छोटी मदत,
+                कोणाच्यातरी आयुष्यात
+                मोठा बदल घडवू शकते.
+            </h2>
+
+            <p>
+                शिक्षण, पाणी, रोजगार आणि महिला
+                सक्षमीकरणासाठी आपल्या योगदानातून
+                आम्हाला मदत करा.
+            </p>
+
+
+            <div class="donation-features">
+
+                <div>
+                    ✓ सुरक्षित पेमेंट
+                </div>
+
+                <div>
+                    ✓ UPI उपलब्ध
+                </div>
+
+                <div>
+                    ✓ कार्ड पेमेंट
+                </div>
+
+                <div>
+                    ✓ नेट बँकिंग
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PAYMENT BOX -->
+
+        <div class="payment-box reveal">
+
+            <h3>
+                ❤️ देणगी द्या
+            </h3>
+
+
+            <div class="amount-buttons">
+
+                <button
+                    type="button"
+                    data-amount="100"
+                >
+                    ₹100
+                </button>
+
+                <button
+                    type="button"
+                    data-amount="500"
+                >
+                    ₹500
+                </button>
+
+                <button
+                    type="button"
+                    data-amount="1000"
+                >
+                    ₹1,000
+                </button>
+
+                <button
+                    type="button"
+                    data-amount="2500"
+                >
+                    ₹2,500
+                </button>
+
+                <button
+                    type="button"
+                    data-amount="5000"
+                >
+                    ₹5,000
+                </button>
+
+            </div>
+
+
+            <label
+                class="custom-label"
+                for="donationAmount"
+            >
+                किंवा स्वतःची रक्कम निवडा
+            </label>
+
+
+            <div class="amount-input">
+
+                <span>
+                    ₹
+                </span>
+
+                <input
+                    type="number"
+                    id="donationAmount"
+                    min="1"
+                    placeholder="रक्कम"
+                >
+
+            </div>
+
+
+            <div class="donor-fields">
+
+                <input
+                    type="text"
+                    id="donorName"
+                    placeholder="आपले नाव"
+                >
+
+                <input
+                    type="email"
+                    id="donorEmail"
+                    placeholder="आपला ई-मेल"
+                >
+
+                <input
+                    type="tel"
+                    id="donorPhone"
+                    placeholder="मोबाईल नंबर"
+                >
+
+            </div>
+
+
+            <button
+                type="button"
+                class="payment-button"
+                id="paymentButton"
+            >
+
+                ❤️ देणगी द्या
+
+            </button>
+
+
+            <p class="payment-note">
+
+                🔒 सुरक्षित Razorpay Checkout • Test Mode
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section id="contact" class="section">
+
+    <div class="container">
+
+
+        <div class="section-head reveal">
+
+            <span class="section-kicker">
+                संपर्क
+            </span>
+
+            <h2>
+                आमच्याशी बोला
+            </h2>
+
+            <p>
+                सहकार्य, स्वयंसेवा किंवा देणगीसाठी
+                आमच्याशी संपर्क साधा.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <div class="contact-info reveal">
+
+                <h2>
+                    संपर्क माहिती
+                </h2>
+
+                <p>
+                    आम्हाला तुमच्याशी जोडले जाणे
+                    नेहमीच आनंददायी आहे.
+                </p>
+
+
+                <div class="contact-item">
+
+                    <strong>
+                        📍 पत्ता
+                    </strong>
+
+                    <span>
+                        नाशिक, महाराष्ट्र, भारत
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>
+                        📞 फोन
+                    </strong>
+
+                    <span>
+                        +91 98765 43210
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>
+                        ✉ ई-मेल
+                    </strong>
+
+                    <span>
+                        info@sevatrust.org
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>
+                        🕐 कार्यालयीन वेळ
+                    </strong>
+
+                    <span>
+                        सोमवार ते शनिवार —
+                        सकाळी १० ते संध्याकाळी ६
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <form
+                class="contact-form reveal"
+                id="contactForm"
+            >
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label>
+                            आपले नाव
+                        </label>
+
+                        <input
+                            class="form-control"
+                            type="text"
+                            required
+                            placeholder="आपले पूर्ण नाव"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            मोबाईल नंबर
+                        </label>
+
+                        <input
+                            class="form-control"
+                            type="tel"
+                            placeholder="9876543210"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        ई-मेल
+                    </label>
+
+                    <input
+                        class="form-control"
+                        type="email"
+                        required
+                        placeholder="example@gmail.com"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        विषय
+                    </label>
+
+                    <select class="form-control">
+
+                        <option>
+                            विषय निवडा
+                        </option>
+
+                        <option>
+                            देणगी
+                        </option>
+
+                        <option>
+                            स्वयंसेवा
+                        </option>
+
+                        <option>
+                            सहकार्य
+                        </option>
+
+                        <option>
+                            इतर
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        संदेश
+                    </label>
+
+                    <textarea
+                        class="form-control"
+                        required
+                        placeholder="आपला संदेश लिहा..."
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    संदेश पाठवा →
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <div>
+
+            <div class="footer-logo">
+                स
+            </div>
+
+            <h3>
+                सेवा परिवर्तन ट्रस्ट
+            </h3>
+
+            <p>
+                समाजाच्या प्रगतीसाठी,
+                पर्यावरणाच्या संवर्धनासाठी आणि
+                प्रत्येक व्यक्तीच्या सन्मानपूर्ण
+                जीवनासाठी आमचा प्रयत्न.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                जलद दुवे
+            </h3>
+
+            <a href="#home">
+                मुख्यपृष्ठ
+            </a>
+
+            <a href="#about">
+                आमच्याबद्दल
+            </a>
+
+            <a href="#info">
+                आमचे कार्य
+            </a>
+
+            <a href="#gallery">
+                गॅलरी
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                उपक्रम
+            </h3>
+
+            <a href="#info">
+                जलसंवर्धन
+            </a>
+
+            <a href="#info">
+                शिक्षण
+            </a>
+
+            <a href="#info">
+                महिला सक्षमीकरण
+            </a>
+
+            <a href="#info">
+                पर्यावरण
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                संपर्क
+            </h3>
+
+            <p>
+                📍 नाशिक, महाराष्ट्र
+            </p>
+
+            <p>
+                📞 +91 98765 43210
+            </p>
+
+            <p>
+                ✉ info@sevatrust.org
+            </p>
+
+            <div class="footer-social">
+
+                <a href="#">
+                    f
+                </a>
+
+                <a href="#">
+                    ◎
+                </a>
+
+                <a href="#">
+                    ▶
+                </a>
+
+                <a href="#">
+                    in
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 सेवा परिवर्तन ट्रस्ट
+        | सर्व हक्क राखीव
+
+    </div>
+
+</footer>
+
+
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="toast"
+></div>
+
+
+<!-- SCROLL TOP -->
+
+<button
+    class="scroll-top"
+    id="scrollTop"
+    aria-label="Scroll to top"
+>
+    ↑
+</button>
+
+
+<script>
+
+/* =========================================================
+   RAZORPAY CONFIGURATION
+========================================================= */
+
+/*
+    IMPORTANT:
+
+    येथे फक्त Razorpay TEST KEY ID टाका.
+
+    Example:
+
+    rzp_test_xxxxxxxxxxxxx
+
+    KEY SECRET येथे कधीही ठेवू नका.
+*/
+
+const RAZORPAY_KEY_ID =
+    "YOUR_RAZORPAY_TEST_KEY_ID";
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+const menuToggle =
+    document.getElementById("menuToggle");
+
+const navMenu =
+    document.getElementById("navMenu");
+
+
+menuToggle.addEventListener(
+    "click",
+    function(){
+
+        navMenu.classList.toggle("active");
+
+        this.textContent =
+            navMenu.classList.contains("active")
+            ? "✕"
+            : "☰";
+
+    }
+);
+
+
+/* Close mobile menu */
+
+document
+.querySelectorAll(".nav-menu a")
+.forEach(function(link){
+
+    link.addEventListener(
+        "click",
+        function(){
+
+            navMenu.classList.remove("active");
+
+            menuToggle.textContent = "☰";
+
+        }
+    );
+
+});
+
+
+/* =========================================================
+   TOAST
+========================================================= */
+
+function showToast(message){
+
+    const toast =
+        document.getElementById("toast");
+
+    toast.textContent = message;
+
+    toast.classList.add("show");
+
+    setTimeout(function(){
+
+        toast.classList.remove("show");
+
+    },4000);
+
+}
+
+
+/* =========================================================
+   DONATION AMOUNT BUTTONS
+========================================================= */
+
+const amountButtons =
+    document.querySelectorAll(
+        ".amount-buttons button"
+    );
+
+const donationAmount =
+    document.getElementById(
+        "donationAmount"
+    );
+
+
+amountButtons.forEach(function(button){
+
+    button.addEventListener(
+        "click",
+        function(){
+
+            amountButtons.forEach(
+                function(btn){
+
+                    btn.classList.remove(
+                        "selected"
+                    );
+
+                }
+            );
+
+
+            this.classList.add(
+                "selected"
+            );
+
+
+            donationAmount.value =
+                this.dataset.amount;
+
+        }
+    );
+
+});
+
+
+/* =========================================================
+   RAZORPAY PAYMENT
+========================================================= */
+
+document
+.getElementById("paymentButton")
+.addEventListener(
+    "click",
+    startPayment
+);
+
+
+function startPayment(){
+
+    const amount =
+        Number(
+            donationAmount.value
+        );
+
+
+    const name =
+        document
+        .getElementById("donorName")
+        .value
+        .trim();
+
+
+    const email =
+        document
+        .getElementById("donorEmail")
+        .value
+        .trim();
+
+
+    const phone =
+        document
+        .getElementById("donorPhone")
+        .value
+        .trim();
+
+
+    /* Validate amount */
+
+    if(
+        !amount ||
+        amount <= 0
+    ){
+
+        showToast(
+            "कृपया देणगीची योग्य रक्कम निवडा."
+        );
+
+        donationAmount.focus();
+
+        return;
+
+    }
+
+
+    /* Validate name */
+
+    if(!name){
+
+        showToast(
+            "कृपया आपले नाव लिहा."
+        );
+
+        document
+        .getElementById("donorName")
+        .focus();
+
+        return;
+
+    }
+
+
+    /* Validate email */
+
+    if(!email){
+
+        showToast(
+            "कृपया आपला ई-मेल लिहा."
+        );
+
+        document
+        .getElementById("donorEmail")
+        .focus();
+
+        return;
+
+    }
+
+
+    /* Check Razorpay key */
+
+    if(
+        RAZORPAY_KEY_ID ===
+        "YOUR_RAZORPAY_TEST_KEY_ID"
+    ){
+
+        showToast(
+            "Razorpay Test Key ID आधी code मध्ये टाका."
+        );
+
+        return;
+
+    }
+
+
+    /*
+        Razorpay amount is in paise.
+
+        ₹500 = 50000 paise
+    */
+
+    const amountInPaise =
+        Math.round(amount * 100);
+
+
+    const options = {
+
+        key:
+            RAZORPAY_KEY_ID,
+
+        amount:
+            amountInPaise,
+
+        currency:
+            "INR",
+
+        name:
+            "सेवा परिवर्तन ट्रस्ट",
+
+        description:
+            "सामाजिक कार्यासाठी देणगी",
+
+        image:
+            "",
+
+        prefill:{
+
+            name:
+                name,
+
+            email:
+                email,
+
+            contact:
+                phone
+
+        },
+
+        notes:{
+
+            donation_type:
+                "Trust Donation"
+
+        },
+
+        theme:{
+
+            color:
+                "#176f4e"
+
+        },
+
+
+        handler:function(response){
+
+            console.log(
+                "Razorpay Payment ID:",
+                response.razorpay_payment_id
+            );
+
+
+            showToast(
+                "🎉 धन्यवाद! आपले पेमेंट पूर्ण झाले आहे."
+            );
+
+
+            /*
+                IMPORTANT:
+
+                Production मध्ये येथे payment ID
+                तुमच्या backend वर पाठवून
+                signature verification करणे आवश्यक आहे.
+            */
+
+        },
+
+
+        modal:{
+
+            ondismiss:function(){
+
+                showToast(
+                    "पेमेंट विंडो बंद करण्यात आली."
+                );
+
+            }
+
+        }
+
+    };
+
+
+    const razorpay =
+        new Razorpay(options);
+
+
+    razorpay.on(
+        "payment.failed",
+        function(response){
+
+            console.error(
+                response.error
+            );
+
+
+            showToast(
+                "❌ पेमेंट अयशस्वी झाले. कृपया पुन्हा प्रयत्न करा."
+            );
+
+        }
+    );
+
+
+    razorpay.open();
+
+}
+
+
+/* =========================================================
+   CONTACT FORM
+========================================================= */
+
+document
+.getElementById("contactForm")
+.addEventListener(
+    "submit",
+    function(event){
+
+        event.preventDefault();
+
+        showToast(
+            "धन्यवाद! आपला संदेश नोंदवला गेला आहे."
+        );
+
+        this.reset();
+
+    }
+);
+
+
+/* =========================================================
+   SCROLL TO TOP
+========================================================= */
+
+const scrollTop =
+    document.getElementById(
+        "scrollTop"
+    );
+
+
+window.addEventListener(
+    "scroll",
+    function(){
+
+        if(window.scrollY > 500){
+
+            scrollTop.classList.add(
+                "show"
+            );
+
+        }else{
+
+            scrollTop.classList.remove(
+                "show"
+            );
+
+        }
+
+    }
+);
+
+
+scrollTop.addEventListener(
+    "click",
+    function(){
+
+        window.scrollTo({
+
+            top:0,
+
+            behavior:"smooth"
+
+        });
+
+    }
+);
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const revealElements =
+    document.querySelectorAll(
+        ".reveal"
+    );
+
+
+const observer =
+    new IntersectionObserver(
+        function(entries){
+
+            entries.forEach(
+                function(entry){
+
+                    if(
+                        entry.isIntersecting
+                    ){
+
+                        entry.target.classList.add(
+                            "visible"
+                        );
+
+                        observer.unobserve(
+                            entry.target
+                        );
+
+                    }
+
+                }
+            );
+
+        },
+        {
+            threshold:.12
+        }
+    );
+
+
+revealElements.forEach(
+    function(element){
+
+        observer.observe(
+            element
+        );
+
+    }
+);
+
+
+/* =========================================================
+   LANGUAGE SWITCHER
+========================================================= */
+
+const translations = {
+
+    mr:{
+
+        title:
+            "एकत्र येऊया,<br><span>समाज घडवूया.</span>",
+
+        description:
+            "शिक्षण, जलसंवर्धन, महिला सक्षमीकरण आणि शाश्वत उपजीविकेच्या माध्यमातून समाजामध्ये सकारात्मक बदल घडविण्यासाठी आम्ही कार्यरत आहोत."
+
+    },
+
+    hi:{
+
+        title:
+            "आइए साथ आएं,<br><span>समाज बनाएं।</span>",
+
+        description:
+            "शिक्षा, जल संरक्षण, महिला सशक्तिकरण और टिकाऊ आजीविका के माध्यम से समाज में सकारात्मक बदलाव लाने के लिए हम कार्यरत हैं।"
+
+    },
+
+    en:{
+
+        title:
+            "Together We Can,<br><span>Build a Better Society.</span>",
+
+        description:
+            "We work to create positive social change through education, water conservation, women's empowerment and sustainable livelihoods."
+
+    }
+
+};
+
+
+document
+.getElementById("languageSelect")
+.addEventListener(
+    "change",
+    function(){
+
+        const language =
+            this.value;
+
+        const data =
+            translations[language];
+
+
+        const title =
+            document.getElementById(
+                "heroTitle"
+            );
+
+        const description =
+            document.getElementById(
+                "heroDescription"
+            );
+
+
+        title.style.opacity = "0";
+
+        description.style.opacity = "0";
+
+
+        setTimeout(
+            function(){
+
+                title.innerHTML =
+                    data.title;
+
+                description.textContent =
+                    data.description;
+
+
+                title.style.opacity = "1";
+
+                description.style.opacity =
+                    "1";
+
+            },
+            200
+        );
+
+    }
+);
+
+</script>
+
+</body>
+</html>
